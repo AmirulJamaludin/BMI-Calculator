@@ -18,26 +18,26 @@ if st.button("Calculate BMI"):
     
     # Print BMI Category
     if bmi < 18.5:
-    category = "Underweight"
-    color = "#C6C1DE"
+        category = "Underweight"
+        color = "#C6C1DE"
 
     elif 18.5 <= bmi < 25:
-    category = "Normal"
-    color = "#EB8DBA"   
+        category = "Normal"
+        color = "#EB8DBA"   
 
     elif 25 <= bmi < 30:
-    category = "Overweight"
-    color = "#CF4646"
+        category = "Overweight"
+        color = "#CF4646"
 
     else:
-    category = "Obese"
-    color = "#0E1533"
+        category = "Obese"
+        color = "#0E1533"
 
     st.markdown(
         f"""
-    <div style='background-color:{color};padding:15px;border-radius:10px;text-align:center'>
-    <h3 style='color: #F5F5C1;'>Your BMI Category : {category}</h3>
-    </div>
+        <div style='background-color:{color};padding:15px;border-radius:10px;text-align:center'>
+        <h3 style='color: #F5F5C1;'>Your BMI Category : {category}</h3>
+        </div>
         """,
-    unsafe_allow_html=True
+        unsafe_allow_html=True
     )
